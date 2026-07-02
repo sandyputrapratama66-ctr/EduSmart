@@ -1,0 +1,2 @@
+# EduSmart
+sistem adminitrasi sekolah
